@@ -19,8 +19,8 @@ const Home = () => {
                     <div className="w-full md:w-2/4">
 
                         <div className="text-4xl md:text-5xl m-5 md:m-10 mt-10 md:mt-20 mb-0 font-bold text-wrap relative md:h-1/8  w-11/12 md:top-8 ">
-                            Empower Your Future with{" "}
-                            <HighlightText text={"Coding Skills"} />
+                            Learning Path Dashboard to{" "}
+                            <HighlightText text={"Enhancing Skills"} />
                         </div>
                         <div className="m-5 md:m-10 mt-2 md:mt-2 text-richblack-700 text-wrap relative md:h-1/6  md:top-4 w-10/12 md:mb-0">
                             With our online coding courses, you can learn at your own pace, from anywhere in the world, and get access to a wealth of resources, including hands-on projects, quizzes, and personalized feedback from instructors.
